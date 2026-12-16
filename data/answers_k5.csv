@@ -1,300 +1,276 @@
 question,expected_section,covered,answer,cited_sections,retrieved
-How much vacation am I entitled to?,184,True,"Under the federal rules (Canada Labour Code, Part III), how much paid vacation you get depends on how long you have worked for the same employer:
+How much vacation am I entitled to?,184,True,"Under the Canada Labour Code (which applies to federally regulated workplaces), how much vacation you get depends on how long you have worked for the same employer (s. 184):
 
-- After 1 year of work: at least 2 weeks of vacation each year (s. 184).
-- After 5 years in a row with the same employer: at least 3 weeks each year (s. 184).
-- After 10 years in a row with the same employer: at least 4 weeks each year (s. 184).
+- After 1 year of employment: at least 2 weeks of paid vacation each year.
+- After 5 years in a row with the same employer: at least 3 weeks.
+- After 10 years in a row with the same employer: at least 4 weeks.
 
-Vacation pay: You are also paid for your vacation. Your vacation pay is a percentage of what you earned during the year of work that gave you the vacation (s. 184.01):
-- 4% of your wages if you have at least 1 year of work.
-- 6% if you have at least 5 years in a row with the same employer.
-- 8% if you have at least 10 years in a row with the same employer.
+Vacation pay (s. 184.01) is based on the wages you earned during the year of work that gave you the vacation:
+- 4% of your wages (2 weeks of vacation),
+- 6% of your wages after 5 years in a row with the same employer,
+- 8% of your wages after 10 years in a row with the same employer.
 
-When you must get it: Your employer has to let you take your vacation. It must start no later than 10 months after the end of the year of work that earned it (s. 185). If you take your vacation in more than one chunk, you get paid for each chunk based on how much of your yearly vacation you are using (s. 185).
+Other helpful points:
+- Your employer must let you take your vacation. It has to start no later than 10 months after the end of the year of work that earned it (s. 185).
+- If you split your vacation into more than one period, you get paid a matching share of your vacation pay for each period (s. 185).
+- If a general holiday (statutory holiday) falls during your vacation, your vacation can be extended by one day for each holiday. You also get paid for the holiday on top of your vacation pay (s. 187).
+- In some cases, you can interrupt your vacation to take certain leaves, such as sick leave. You must give your employer written notice of the interruption, and written notice if you plan to resume your vacation right after (s. 187.1).
 
-Holidays during vacation: If a general holiday (for example, a statutory holiday) falls during your vacation, your vacation can be made longer by one day for each holiday. You also get your holiday pay on top of your vacation pay (s. 187).
+These are minimum amounts. Your employment contract or collective agreement may give you more.
 
-Interrupting your vacation: In some cases, you can stop your vacation to take certain other types of leave, such as sick leave or other protected leaves. If you do this, you must tell your employer in writing (s. 187.1).
+This information is for general information only and is not legal advice. These rules apply only to federally regulated workplaces, not to provincial or territorial rules. If you need advice about your own situation, consider speaking with a lawyer or contacting the Labour Program.",184;184.01;185;187;187.1,185;184.01;187;184;187.1
+How many weeks of vacation do I get after working somewhere for 6 years?,184,True,"If you work in a federally regulated workplace and have completed at least five years in a row with the same employer, you are entitled to at least three weeks of paid vacation each year. Since you have worked there for 6 years, you get at least 3 weeks. This goes up to at least four weeks once you complete 10 years in a row with the same employer (s. 184).
 
-Note: These are minimum standards. Your employment contract or collective agreement may give you more. These rules only apply to federally regulated workplaces (such as banks, airlines, telecommunications, and interprovincial transportation). If you work for a provincially regulated employer, your province's or territory's rules apply instead.
+Your vacation pay for those three weeks must be at least 6% of the wages you earned during the year of work that the vacation is for (s. 184.01).
 
-This information is for informational purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",184;184.01;185;187;187.1,185;184.01;187;184;187.1
-How many weeks of vacation do I get after working somewhere for 6 years?,184,True,"Under the federal rules, once you have worked for the same employer for at least five years in a row, you are entitled to at least three weeks of paid vacation each year (s. 184). At 6 years, you fall into this group. You move up to at least four weeks once you reach 10 years in a row with the same employer (s. 184).
+These are minimums. Your employer can give you more, but not less.
 
-Your vacation pay at this stage is at least 6% of the wages you earned during the year of work that the vacation is for (s. 184.01). At 10 years, it goes up to 8% (s. 184.01).
+This information applies only to federally regulated workplaces under the Canada Labour Code. It does not cover provincial or territorial rules. This is for informational purposes only and is not legal advice. If you need legal advice, please speak with a lawyer.",184;184.01,184;184.01;230;193;187.1
+How is my vacation pay calculated?,184.01,True,"Under the Canada Labour Code (which applies to federally regulated workplaces), your vacation pay is a percentage of the wages you earned during the year of employment that your vacation is for. The percentage depends on how long you have worked for the same employer (s. 184.01):
 
-These are minimums. Your employment contract or collective agreement may give you more.
+- 4% of your wages for that year, as a starting point.
+- 6% of your wages, once you have completed at least 5 years in a row with the same employer.
+- 8% of your wages, once you have completed at least 10 years in a row with the same employer.
 
-Please note that these rules apply only to federally regulated workplaces, such as banks, airlines, telecommunications companies and interprovincial transportation. If you work for a provincially regulated employer, your province's or territory's labour standards apply instead.
+Example: if you earned $50,000 in your year of employment and have worked for your employer for 6 years in a row, your vacation pay would be 6% of $50,000, which is $3,000.
 
-This information is for informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer.",184;184.01,184;184.01;230;193;187.1
-How is my vacation pay calculated?,184.01,True,"Under the Canada Labour Code (which applies to federally regulated workplaces), your vacation pay is a percentage of the wages you earned during the year of employment that gave you the vacation. The percentage depends on how long you have worked for the same employer without a break (s. 184.01):
+Other helpful points:
+- If you take your vacation all at once, you get all of your vacation pay for it. If you split your vacation into more than one period, you get a matching share of the vacation pay for each period. Your employer must pay it at the times set out in the regulations (s. 185).
+- Your employer must let you start your vacation no later than 10 months after the end of the year of employment that earned it (s. 185).
+- Vacation pay is treated as wages for all purposes (s. 186).
+- If a general holiday falls during your vacation, your vacation may be extended by one day for each holiday. Your employer must also pay you your holiday wages on top of your vacation pay (s. 187).
 
-- 4% of your wages for that year (the basic rate).
-- 6% of your wages if you have completed at least 5 years in a row with the same employer.
-- 8% of your wages if you have completed at least 10 years in a row with the same employer.
-
-For example, if you earned $50,000 in the year and have worked there for 3 years, your vacation pay would be 4%, or $2,000. If you had worked there for 6 years in a row, it would be 6%, or $3,000.
-
-Other points about how it is paid:
-- If you take all your vacation at once, you get all the vacation pay for that vacation. If you split your vacation into more than one period, you get a matching share of the vacation pay for each period. The timing of the payment is set by the regulations (s. 185).
-- Your employer must let you take your vacation no later than 10 months after the end of the year of employment that earned it (s. 185).
-- Vacation pay counts as wages for all purposes (s. 186).
-- If a general holiday falls during your vacation, your vacation may be extended by one day for each holiday. Your employer must also pay you your holiday wages for those days, on top of your vacation pay (s. 187).
-
-This information applies only to federally regulated workplaces, not provincial or territorial ones. It is for informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer.",184.01;185;186;187,185;191;186;187;184.01
-How much vacation pay am I owed if I am laid off?,188,False,"The sections of the Canada Labour Code, Part III provided here do not answer this question. They don't say how much vacation pay you are owed, how it is calculated, or what happens to your vacation pay if you are laid off. The provided sections only cover when your employer must give you vacation and pay you for it during your job, and they say that vacation pay counts as wages. They don't cover layoffs or the amount owed.
+This information is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces, not provincial or territorial ones. If you need advice about your own situation, consider speaking with a lawyer or contacting the federal Labour Program.",184.01;185;186;187,185;191;186;187;184.01
+How much vacation pay am I owed if I am laid off?,188,False,"The sections of the Canada Labour Code, Part III that were provided do not say how much vacation pay you are owed if you are laid off. They cover when an employer must give you your vacation and pay your vacation pay, and they say that vacation pay counts as wages. They do not explain how vacation pay is calculated or what happens to it when your job ends or you are laid off. Because of this, I can't give you an amount based on the text I have.
 
 To get an answer, you could:
-- Read the other sections of Part III of the Canada Labour Code that deal with vacation pay and ending a job.
-- Contact the Labour Program at Employment and Social Development Canada.
-- Talk to a lawyer.
+- Look at the other parts of the Canada Labour Code, Part III that deal with how vacation pay is calculated and what is owed when employment ends.
+- Contact the Labour Program (Employment and Social Development Canada), which handles federal labour standards.
+- Talk to a lawyer or legal clinic if you need advice about your own situation.
 
-The Canada Labour Code only covers federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial trucking. If you work in a provincially regulated workplace, your province's or territory's employment standards rules apply instead.
+The Canada Labour Code only applies to federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial transportation. If your workplace is provincially regulated, your province's or territory's employment standards rules apply instead.
 
-This information is for general informational purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",,185;251.001;242;193;186
-What is the most hours I can be made to work in a week?,171,True,"Under the federal rules, the general limit is 48 hours of work in a week. Your employer can have you work more than the standard 40 hours, but your total hours in a week generally cannot go over 48. The government can also set a lower limit for certain workplaces through regulations (s. 171(1)).
+This is for information only and is not legal advice.",,185;251.001;242;193;186
+What is the most hours I can be made to work in a week?,171,True,"Under the federal rules, the general limit is 48 hours in a week. Your employer can have you work more than the standard 40 hours, but your total hours in any week cannot go over 48. The limit can be even lower if the regulations set a smaller maximum for your type of workplace (s. 171(1)).
 
-Some background:
-- Standard hours are 8 hours a day and 40 hours a week. Hours beyond that are allowed, but the 48-hour weekly maximum still applies (s. 169(1), s. 171(1)).
-- If you have a general holiday with pay in a week, your hours for that week are reduced by one standard workday for each holiday. Any time you work on the holiday is not counted in that calculation (s. 169(3)).
-- You must get at least one full day of rest each week. Where practical, that day should normally be Sunday (s. 173).
+Some helpful background:
+- Your standard hours are 8 hours a day and 40 hours a week. Hours beyond that are over the standard (s. 169(1)).
+- You must get at least one full day of rest each week, and where practical it should be Sunday (s. 173).
 
-Exceptions where you could work more than 48 hours in a single week:
-1. Averaging: If your work naturally has uneven hours, your hours can be averaged over two or more weeks in the way the regulations allow. Some weeks could then go over 48 hours, as long as the average stays within the limit (s. 169(2), s. 171(2)).
-2. Special schedules: Your employer can set up a schedule with more than 48 hours in some weeks, but only if both of these are true (s. 172):
-   - The average over two or more weeks stays at 48 hours a week or less.
-   - The schedule is properly approved:
-     - If you are unionized, your employer and your union must agree in writing.
-     - If you are not unionized and the schedule is just for you, you must approve it in writing.
-     - If the schedule covers a group of non-unionized employees, at least 70% of the affected employees must approve it. In that case, your employer must also post a notice where employees will see it at least 30 days before the schedule starts.
-3. Other situations: The law says the 48-hour limit is also subject to sections 176 and 177 and to regulations under section 175. Those sections were not provided here, so I can't explain what they say. They may allow extra hours in certain situations.
+There are exceptions where you could work more than 48 hours in a single week, as long as your hours average out to no more than 48 hours a week over two or more weeks:
+- Averaging: If the nature of the work needs irregular hours, hours can be averaged over two or more weeks in the way the regulations set out (s. 169(2), s. 171(2)). This averaging lasts for the length of a written agreement with a union, or up to three years if there is no union agreement (s. 169(2.1)).
+- With a union: If you are covered by a collective agreement, your employer and your union can agree in writing to a schedule that goes over 48 hours in some weeks (s. 172(1)).
+- Without a union: Your employer can set up such a schedule only if you approve it in writing (for one employee's schedule) or at least 70% of the affected employees approve it (s. 172(2)). In that case, your employer generally has to post a notice of the new schedule where employees can easily see it at least 30 days before it starts (s. 172(3)). That notice is not needed when the schedule change comes from an employee's own request about their work conditions (s. 172(4)).
 
-This is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces in Canada, not to provincial or territorial rules. If you need advice about your own situation, consider speaking with a lawyer or contacting the federal Labour Program.",171;169;172;173,171;169;173;172;170
-How many hours are in a standard work week?,169,True,"Under the Canada Labour Code (which applies to federally regulated workplaces), the standard work week is 40 hours. Standard hours of work should not go over 8 hours in a day and 40 hours in a week, and an employer generally cannot have you work longer than that in your standard hours (s. 169(1)). Any hours worked beyond the standard hours are considered overtime (s. 166).
+The law also mentions other exceptions in sections 176 and 177 and in regulations under section 175 (s. 171(1)). Those sections were not included in the text provided, so I can't explain them here.
 
-There are a few exceptions:
-- Averaging: If the nature of the work requires irregular hours, the hours can be averaged over two or more weeks, as set out in the regulations (s. 169(2)). This averaging can last for the length of a written agreement with a union, or up to three years if there is no such agreement (s. 169(2.1)).
-- Modified work schedules: An employer can set up a schedule with longer days, as long as the hours average no more than 40 per week over two or more weeks. If you are in a union, the employer and the union must agree to this in writing. If you are not in a union, you must approve it in writing if the schedule is just for you, or at least 70% of the affected employees must approve it if it covers a group. For group schedules, the employer must also post a notice at least 30 days before the change takes effect (s. 170).
-- General holidays: In a week with a paid general holiday, the standard hours for that week are reduced by one day's standard hours for each holiday (s. 169(3)).
+This is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces, not to provincial or territorial rules. If you need advice about your own situation, consider speaking with a lawyer or contacting the federal Labour Program.",171;169;173;172,171;169;173;172;170
+How many hours are in a standard work week?,169,True,"Under the Canada Labour Code (federally regulated workplaces only), the standard work week is 40 hours. Standard hours of work cannot go over 8 hours in a day and 40 hours in a week, unless another rule in this part of the law allows it (s. 169(1)). For this rule, a ""week"" means the period from midnight Saturday to midnight the following Saturday (s. 166).
 
-Even when overtime is worked, the total hours in a week generally cannot go over 48, with some exceptions (s. 171). You must also get at least one full day of rest each week, and Sunday should normally be that day when practical (s. 173).
+Some things that can change this:
+- **Averaging:** If the work needs irregular hours, the hours can be averaged over two or more weeks, as set out in the regulations (s. 169(2)).
+- **Modified work schedules:** An employer can set up a schedule with longer days, as long as the average over two or more weeks is no more than 40 hours a week. If you are in a union, the employer and the union must agree in writing. If you are not in a union, the affected employee must approve it in writing, or at least 70% of the affected employees must approve it (s. 170).
+- **Weeks with general holidays:** If a paid general holiday falls in a week, the standard hours for that week are reduced by one day's standard hours for each holiday (s. 169(3)).
+- **Overtime and the maximum:** Hours worked beyond the standard hours are overtime (s. 166). In general, total hours (including overtime) cannot go over 48 hours in a week, although some exceptions and regulations may change this (s. 171).
+- **Day of rest:** Each employee must normally get at least one full day of rest each week, and where practical this should be Sunday (s. 173).
 
-For this law, a 'week' runs from midnight Saturday to midnight the following Saturday (s. 166).
-
-This information is for informational purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",169;170;171;173;166,169;171;170;166;173
+This information is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces, not provincial or territorial ones. If you need advice about your own situation, consider speaking with a lawyer.",169;166;170;171;173,169;171;170;166;173
 How many hours of rest am I entitled to between shifts?,169.2,True,"Under the Canada Labour Code, you are entitled to a rest period of at least 8 hours in a row between your work periods or shifts (s. 169.2(1)).
 
-There is one exception. Your employer can ask you to work extra hours that cut your rest below 8 hours, but only when your work is needed to deal with a situation the employer could not have reasonably seen coming, and that is, or could be, an immediate or serious threat of:
+There is one exception. Your employer can ask you to work extra hours that leave you with less than 8 hours of rest, but only when your work is needed to deal with a situation the employer could not reasonably have seen coming, and that creates (or could reasonably be expected to create) an immediate or serious:
+- threat to anyone's life, health or safety;
+- threat of damage to or loss of property; or
+- threat of serious disruption to the normal operation of the workplace (s. 169.2(2)).
+
+Also good to know: your work schedule should be set up so that you get at least one full day of rest each week. Where practical, Sunday should normally be that day of rest (s. 173).
+
+These rules apply only to federally regulated workplaces (for example, banks, airlines, telecommunications, and interprovincial transportation). If you work for a provincially regulated employer, your province's or territory's employment standards apply instead.
+
+This information is for general informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer or contacting the Labour Program of the Government of Canada.",169.2;173,169.2;173;264;166;238.1
+How much time off do I get between two shifts?,169.2,True,"Under the Canada Labour Code, you have the right to a rest period of at least 8 hours in a row between the end of one shift and the start of the next (s. 169.2). Your employer must give you this break.
+
+There is one exception. Your employer can ask you to work extra hours, even if this leaves you with less than 8 hours of rest between shifts, but only to deal with a situation the employer could not reasonably have seen coming, and only if that situation poses (or could reasonably be expected to pose) an immediate or serious threat of:
 - harm to someone's life, health or safety;
 - damage to or loss of property; or
-- serious disruption to the normal operation of the workplace (s. 169.2(2)).
+- serious disruption to the normal operation of the employer's workplace (s. 169.2).
 
-Also, separate from the rest between shifts, your hours in a week must be scheduled so that you get at least one full day of rest each week. Where practical, Sunday should normally be that day of rest, unless the regulations say otherwise (s. 173). A 'day' means any 24 hours in a row (s. 166).
+This applies only to federally regulated workplaces, such as banks, airlines, interprovincial trucking, and telecommunications. If you work for a provincially regulated employer, your province's or territory's rules apply instead.
 
-These rules apply only to federally regulated workplaces in Canada. They do not cover provincial or territorial labour standards.
+This information is for general purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer or contacting the Labour Program of Employment and Social Development Canada.",169.2,169.2;238.1;174;203.3;182.2
+"My employer is refusing to pay me overtime, what can I do?",174,True,"This is for general information only and is not legal advice. It applies only to federally regulated workplaces in Canada, not provincial or territorial ones.
 
-This information is for informational purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",169.2;173;166,169.2;173;264;166;238.1
-How much time off do I get between two shifts?,169.2,True,"Under the Canada Labour Code, you have the right to a rest period of at least 8 hours in a row between the end of one shift and the start of the next (s. 169.2).
+**What you are owed**
+When your employer requires you, or allows you, to work overtime, you must be paid at least one and a half times your regular hourly rate for those hours (s. 174(1)(a)). Your employer cannot simply refuse to pay for overtime you worked.
 
-There is one exception. Your employer can ask you to work extra hours that cut your rest period to less than 8 hours, but only if your work is needed to deal with a situation the employer could not reasonably have seen coming, and that situation creates (or could be expected to create) an immediate or serious:
-- threat to the life, health or safety of any person;
-- threat of damage to or loss of property; or
-- threat of serious disruption to the normal operation of the workplace (s. 169.2).
+**Time off instead of pay**
+The only other option is time off with pay instead of overtime pay. This is allowed only if all of these are true:
+- You asked for it.
+- You and your employer signed a written agreement.
+- You get at least 1.5 hours off for every hour of overtime (s. 174(1)(b) and (2)(a)).
 
-Outside of these kinds of unexpected emergencies, your employer must give you at least 8 hours in a row off between shifts.
+The time off must normally be taken within 3 months after the end of the pay period in which you worked the overtime. A collective agreement or another written agreement can allow longer. If you are not covered by a collective agreement, the limit is 12 months (s. 174(2)(b) and (3)).
 
-Please note: this applies only to federally regulated workplaces in Canada (for example, banks, airlines, telecommunications, and interprovincial transportation). If you work for a provincially regulated employer, your province's or territory's employment standards rules apply instead.
+If you don't use the time off within that period, your employer must pay you for those hours at 1.5 times your regular rate. They must do this within 30 days after the period ends (s. 174(4)). If you leave your job before using the time off, your employer must pay it out within 30 days of your last day (s. 174(5)).
 
-This information is for general informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer or contacting the Labour Program of the Government of Canada.",169.2,169.2;238.1;174;216;231
-"My employer is refusing to pay me overtime, what can I do?",174,True,"This is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces in Canada, not provincial or territorial ones.
+**What can happen to an employer who doesn't pay**
+If your employer is convicted of an offence under this part of the law for not paying you, the court must order them to pay the overtime you are owed. This is in addition to any other penalty (s. 258(1)). If your employer did not keep accurate records of your hours, the court will assume you worked the maximum weekly hours allowed and are owed the full weekly wage (s. 258(3)).
 
-**Your right to overtime pay**
-If your employer asks you to work overtime, or allows you to, you are entitled to one of two things (s. 174(1)):
-- Pay of at least 1.5 times your regular hourly rate for each overtime hour, or
-- At least 1.5 hours of paid time off for each overtime hour.
-
-Paid time off instead of pay is only allowed if you asked for it and you and your employer signed a written agreement (s. 174(2)). Without that agreement, your employer must pay you.
-
-**If you agreed to time off but did not get it**
-- The time off usually has to be taken within 3 months after the end of the pay period when you worked the overtime. A written agreement or collective agreement can allow longer. Without a collective agreement, the limit is 12 months (s. 174(2) and (3)).
-- If you do not take the time off within that period, your employer must pay you for those overtime hours at 1.5 times your regular rate. They must do this within 30 days after the period ends (s. 174(4)).
-- If you leave or lose your job before using the time off, your employer must pay you for it at 1.5 times your regular rate within 30 days after your last day (s. 174(5)).
-
-**What happens if your employer is found guilty**
-Not paying what you are owed under this law can be an offence. If a court convicts your employer, it must order them to pay you the overtime they owe (s. 258(1)). If your employer did not keep accurate records of your hours, the court will assume you worked the maximum weekly hours allowed and are owed the full weekly wage for them (s. 258(3)).
-
-**If more than one company is involved**
-If related businesses with common control employ you, the Minister can declare them a single employer. Each of them can then be held responsible for your unpaid overtime (s. 255).
-
-**What the sections provided do not cover**
-They do not explain how to file a complaint, who to contact, or the deadlines for doing so. That information is in other parts of the Canada Labour Code that were not included here.
+If your workplace is run by related companies under common control, the Minister can treat them as a single employer. In that case, they can all be held responsible for unpaid overtime (s. 255).
 
 **Practical steps**
-- Keep your own records of the hours you worked, your pay stubs, and any messages about overtime.
-- Raise the issue with your employer in writing.
-- If you are in a union, talk to your union representative.
-- If you need help with your specific situation, consider getting advice from a lawyer.",174;258;255,174;174.1;258;196;255
-What rate am I paid for overtime?,174,True,"Under the Canada Labour Code (federally regulated workplaces), when you are asked or allowed to work overtime, you must get one of two things (s. 174(1)):
+- Keep your own records of the dates and hours you worked.
+- Keep pay stubs and any written agreements about time off.
+- Ask your employer in writing to pay what you are owed under s. 174.
 
-1. Overtime pay: at least 1.5 times (""time and a half"") your regular rate of pay for each overtime hour. For example, if you normally earn $20 an hour, you get at least $30 for each hour of overtime.
+**What these sections don't cover**
+The sections provided do not explain how to file a complaint, such as with the federal Labour Program, or the deadlines for doing so. I can't give you details on that process from these sections. You may want to contact the federal Labour Program, your union (if you have one), or a lawyer for advice on your situation.",174;258;255,174;174.1;258;196;255
+What rate am I paid for overtime?,174,True,"Under the Canada Labour Code (Part III), which applies to federally regulated workplaces, when your employer requires or allows you to work overtime, you are entitled to be paid at least one and a half times (1.5x) your regular rate of pay for those overtime hours (s. 174(1)(a)). This is often called 'time and a half.'
 
-2. Time off with pay instead of money: at least 1.5 hours of paid time off for each hour of overtime you work.
+Instead of overtime pay, you may be able to take paid time off. You get at least 1.5 hours of paid time off for each hour of overtime you work (s. 174(1)(b)). The following rules apply to time off:
+- It only happens if you ask for it and you and your employer sign a written agreement about it (s. 174(2)(a)).
+- You generally have to take the time off within 3 months after the end of the pay period when you worked the overtime. A collective agreement or a written agreement with your employer can allow a longer period (s. 174(2)(b)).
+- If you are not covered by a collective agreement, that longer period cannot be more than 12 months (s. 174(3)).
+- If you don't use all of your time off within the allowed period, your employer must pay you for the unused overtime at least 1.5 times the regular rate you earned on the day you worked it. They must pay within 30 days after the period ends (s. 174(4)).
+- If you leave your job before using your time off, your employer must pay you for the unused overtime at least 1.5 times your regular rate. They must pay within 30 days after your last day of work (s. 174(5)).
 
-The time-off option has some conditions (s. 174(2) to (5)):
-- It only applies if you ask for it and you and your employer sign a written agreement about it.
-- You usually have to take the time off within 3 months after the end of the pay period when you worked the overtime. A collective agreement (union contract) or a written agreement with your employer can allow a longer period. If you are not covered by a collective agreement, that longer period can be no more than 12 months.
-- If you don't use all the time off within the allowed period, your employer must pay you for the unused overtime at least 1.5 times your regular rate (the rate you earned on the day you worked the overtime), within 30 days after the period ends.
-- If you leave your job before using your banked time off, your employer must pay it out at least 1.5 times your regular rate within 30 days after your last day.
+These rules can be affected by special regulations for certain industries (s. 174(1)). Those regulations were not included in the sections provided.
 
-Please note: these rules can be affected by special regulations for certain industries (s. 174(1)). Also, if you work on a general holiday, different extra-pay rules apply (s. 197).
+This information is for informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer or contacting the federal Labour Program.",174,174;178;196;174.1;197
+How much notice am I entitled to if my employer is terminating my employment?,230,True,"Under the Canada Labour Code (federally regulated workplaces only), how much notice you get depends on how long you have worked for your employer without a break.
 
-This information is for informational purposes only and is not legal advice. If you need advice about your specific situation, consider speaking with a lawyer or contacting the federal Labour Program.",174;197,174;178;196;174.1;197
-How much notice am I entitled to if my employer is terminating my employment?,230,True,"Under the Canada Labour Code (for federally regulated workplaces), the amount of notice depends on how long you have worked for your employer without a break (s. 230(1.1)):
-
-- At least 3 months: 2 weeks
-- At least 3 years: 3 weeks
+Notice you are entitled to (s. 230(1.1)):
+- At least 3 months in a row: 2 weeks
+- At least 3 years in a row: 3 weeks
 - At least 4 years: 4 weeks
 - At least 5 years: 5 weeks
 - At least 6 years: 6 weeks
 - At least 7 years: 7 weeks
-- At least 8 years: 8 weeks (this is the maximum)
+- 8 years or more: 8 weeks (this is the most the law requires)
 
-Your employer can meet this duty in one of three ways (s. 230(1)):
-1. Give you written notice of your end date at least that many weeks ahead of time;
-2. Pay you your regular wages for your regular hours for that many weeks instead of giving notice (often called ""pay in lieu of notice""); or
-3. Use a mix of written notice and pay that adds up to at least the required number of weeks.
+These sections do not set a notice requirement if you have worked there less than 3 months in a row.
 
-Other points that may help you:
-- You are entitled to this notice or pay even if you also have other ways to challenge your dismissal under the Code (s. 230(1.01)).
-- A layoff is generally treated as a termination for these rules, unless the regulations say otherwise (s. 230(3)).
-- Your employer must give you a written statement listing your vacation pay, wages, severance pay and other benefits owed to you. If you get working notice, it must arrive no later than 2 weeks before your last day. If you get pay instead of notice, it must arrive no later than your last day. If you get a mix and your notice period is shorter than 2 weeks, it must arrive on the day you are told your end date (s. 230(2.2)).
-- If you are covered by a collective agreement that lets employees in redundant positions ""bump"" other employees based on seniority, your employer must also give written notice to your union. If you are displaced and then terminated, you still get notice or pay in lieu of notice (s. 230(2) and (2.1)).
-- If 50 or more employees at the same workplace are being terminated within a period of up to 4 weeks, the employer must also give the government at least 16 weeks' written notice. This is in addition to your individual notice (s. 212(1)).
-
-This rule applies only to federally regulated workplaces. It does not cover provincial or territorial labour laws. This information is for general purposes only and is not legal advice. If you need advice about your own situation, please speak with a lawyer.",230;212,230;210;207.3;212;210.1
-"If I get let go, how many weeks of warning do I get?",230,True,"Under the Canada Labour Code (federally regulated workplaces only), if your employer ends your job, they must give you written notice ahead of time, pay you your regular wages instead of notice, or a mix of both that adds up to the required number of weeks (s. 230(1)).
-
-How many weeks you get depends on how long you have worked for that employer without a break (s. 230(1.1)):
-- At least 3 months: 2 weeks
-- At least 3 years: 3 weeks
-- At least 4 years: 4 weeks
-- At least 5 years: 5 weeks
-- At least 6 years: 6 weeks
-- At least 7 years: 7 weeks
-- At least 8 years or more: 8 weeks (this is the maximum)
+How your employer can meet this (s. 230(1)). Your employer must do one of these:
+- Give you written notice of the date your job will end, at least the number of weeks above before that date.
+- Pay you your regular wages for your regular hours for that number of weeks instead of notice (often called ""pay in lieu of notice"").
+- Use a mix of written notice and pay that adds up to at least the required number of weeks.
 
 Other points:
-- You are owed this notice or pay even if you have other ways to challenge your firing, such as an unjust dismissal complaint (s. 230(1.01)).
-- Being laid off generally counts as being let go for these rules, unless a regulation says otherwise (s. 230(3)).
-- Your employer must also give you a written statement of what you are owed, such as vacation pay, wages and severance pay. If you get working notice, this statement must come at least 2 weeks before your last day (or on the day you get notice, if the notice is shorter). If you get pay instead of notice, it must come no later than your last day (s. 230(2.2)).
-- If you are covered by a union agreement that lets you bump another worker when your job becomes redundant, your employer must also give written notice to your union (s. 230(2)), and if you are bumped and let go, you still get notice or pay instead (s. 230(2.1)).
+- You have this right even if you can also file a complaint about the firing, such as an unjust dismissal complaint (s. 230(1.01)).
+- Your employer must give you a written statement of your vacation pay, wages, severance pay and other benefits owed to you (s. 230(2.2)).
+  - If you get working notice, the statement is due at least 2 weeks before your last day.
+  - If you get pay instead of notice, it is due by your last day.
+- A layoff is generally treated the same as a termination, unless the regulations say otherwise (s. 230(3)).
+- If your job is cut and your collective agreement lets you ""bump"" a less senior employee, your employer must also give written notice to you and your union. Any employee who gets bumped and loses their job is also entitled to notice or pay (s. 230(2) and (2.1)).
+- If your employer is ending the jobs of 50 or more employees at one workplace within 4 weeks, it must also give at least 16 weeks' written notice to the government. This is in addition to your own notice (s. 212).
+
+This information is for informational purposes only and is not legal advice. It applies only to federally regulated workplaces, not provincial or territorial ones. If you need advice about your own situation, consider speaking with a lawyer.",230;212,230;210;207.3;212;210.1
+"If I get let go, how many weeks of warning do I get?",230,True,"Under the Canada Labour Code (federally regulated workplaces only), if your employer ends your job, they must give you written notice ahead of time, or pay you your regular wages instead of notice, or a mix of both that adds up to the required number of weeks (s. 230(1)).
+
+The number of weeks depends on how long you have worked for that employer without a break (s. 230(1.1)):
+- At least 3 months: 2 weeks
+- At least 3 years: 3 weeks
+- At least 4 years: 4 weeks
+- At least 5 years: 5 weeks
+- At least 6 years: 6 weeks
+- At least 7 years: 7 weeks
+- At least 8 years: 8 weeks (the maximum)
+
+Other points:
+- Being laid off generally counts as being let go for these rules, unless the regulations say otherwise (s. 230(3)).
+- You are owed this notice or pay even if you also have other ways to challenge your dismissal (s. 230(1.01)).
+- Your employer must also give you a written statement of your vacation pay, wages, severance pay and other benefits owed to you. If you get working notice, you should get it at least two weeks before your last day. If you get pay instead of notice, you should get it by your last day (s. 230(2.2)).
+- If you are unionized and your job becomes redundant under a seniority ""bumping"" provision, the employer must also give written notice to the union (s. 230(2)), and if you are bumped and let go, you still get notice or pay in place of notice (s. 230(2.1)).
 
 The sections provided do not say what happens if you have worked less than 3 months.
 
-This is for informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer.",230,206;230;184;207.3;206.2
-Can I be fired without notice if it is for just cause?,229.1,True,"Yes. Under the Canada Labour Code (federally regulated workplaces only), if you are fired for just cause (a serious, valid reason related to your conduct), your employer does not have to give you the usual notice of termination or pay instead of notice.
+This is for informational purposes only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer.",230,206;230;184;206.2;207.3
+Can I be fired without notice if it is for just cause?,229.1,True,"Yes. Under the Canada Labour Code (which covers federally regulated workplaces), the rules about giving notice when a job ends do not apply if you are dismissed for ""just cause"" (a serious, valid reason related to your conduct). This Division of the Code states that it does not apply to an employee whose job ends by dismissal for just cause (s. 229.1). So if your employer truly has just cause, they are not required under these rules to give you the termination notice.
 
-- **Notice rules don't apply:** The section on individual termination notice says it does not apply to an employee who is dismissed for just cause (s. 229.1).
-- **No severance pay:** Normally, if you have worked 12 months in a row for the same employer, you are owed severance pay when you are let go. That pay is not owed when the firing is for just cause (s. 235).
-- **Even after a notice period ends:** If you were given notice but kept working more than two weeks past the end date, your employer generally has to give you new notice before ending your job. The exception is a firing for just cause, which can happen without new notice (s. 232).
-- **You can challenge it:** Whether a firing really was for just cause can be reviewed. If you believe you were not paid amounts you were owed, the Head (the official who oversees these rules) can decide whether you were truly dismissed for just cause. That decision determines whether you are owed notice pay or severance pay (s. 251).
+It also affects severance pay. Normally, if you have worked for your employer for at least 12 months in a row, you are owed severance pay. That pay is the greater of 2 days' wages for each completed year of work, or 5 days' wages. But this pay is not owed when the dismissal is for just cause (s. 235(1)).
 
-The sections provided do not explain what counts as 'just cause.' If you disagree with your employer's reason, you may want to file a complaint or get legal help.
+Whether there really was just cause can be checked. If you file a complaint about unpaid wages or other amounts, the Head (the official who enforces these rules) can decide whether you were actually dismissed for just cause. If not, the Head can find that you are owed money your employer did not pay (s. 251(1) and (1.1)).
 
-This information is for general informational purposes only and is not legal advice. For advice about your own situation, consider speaking with a lawyer.",229.1;232;235;251,232;229.1;251;235;253
-How do I calculate severance pay if I have been laid off?,235,False,"The sections you provided don't explain how to calculate severance pay, so I can't give you a formula or amount from them. Some of the sections mention severance pay, but none of them set out how much you get or how it is worked out. The rule that actually sets out the calculation was not included in what you shared.
+One more point: if your employer gave you notice but kept you working more than two weeks past the date in that notice, they cannot end your job without giving notice again. The exceptions are if you agree in writing or if you are dismissed for just cause (s. 232).
 
-To get an accurate answer, you could:
-- Share the section of the Canada Labour Code, Part III that deals directly with severance pay, and I can explain it in plain language.
-- Contact the federal Labour Program (Employment and Social Development Canada), which handles federal labour standards.
-- Speak with a lawyer or legal clinic about your situation.
+The sections provided do not explain what counts as ""just cause."" They also do not set out the usual notice period itself.
 
-Please note that the Canada Labour Code only covers federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial transportation. If your workplace is provincially regulated, your province's or territory's employment standards law would apply instead.
+This is for informational purposes only and is not legal advice. If you think you were dismissed unfairly, you may want to speak with a lawyer or contact the Labour Program.",229.1;235;251;232,232;229.1;251;235;253
+How do I calculate severance pay if I have been laid off?,235,False,"The sections of the Canada Labour Code, Part III that were provided do not explain how to calculate severance pay. Some of them mention severance pay, but none of them give the formula or the rules for working out how much you are owed after a lay-off. Because of this, I can't give you a reliable answer from the text I have, and I don't want to guess or use outside information that may be out of date or from provincial law.
 
-This is for informational purposes only and is not legal advice. If you need legal advice, please consult a lawyer.",,242;236;174;213;189
-Am I entitled to severance pay if I am laid off in my first few months?,235,False,"The sections provided don't answer this question, so I can't tell you whether you would get severance pay if you are laid off in your first few months.
+Here is what you can do:
+- Look at the full text of Part III of the Canada Labour Code, especially the part that deals with severance pay.
+- Contact the federal Labour Program (Employment and Social Development Canada), which handles federally regulated workplaces.
+- If you belong to a union, ask your union representative. Your collective agreement may also cover severance.
 
-Some of these sections mention severance pay, but only in passing. None of them explain who qualifies, how long you must have worked first, or how the amount is worked out. The main severance pay rules are in a separate section of Part III (section 235), which was not included here, so I can't say what it requires.
+This is for information only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer or a legal clinic.",,242;236;213;174;189
+Am I entitled to severance pay if I am laid off in my first few months?,235,False,"The sections provided don't answer this question. They mention severance pay in passing, but none of them explain who qualifies for it, such as how long you must have worked before you can get it. Without that text, I can't tell you whether you would get severance pay if you were laid off in your first few months, and I don't want to guess. To get an answer, look at the full severance pay rules in Part III of the Canada Labour Code, or contact the Labour Program at Employment and Social Development Canada. These rules only apply to federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial transportation. If you work in a provincially regulated workplace, your province's employment standards rules apply instead. This is for information only and is not legal advice. If you need advice about your own situation, please speak with a lawyer or legal clinic.",,189;174;236;242;185
+I think I was fired unfairly. Can I file a complaint?,240,True,"Yes, you may be able to file a complaint if you work in a federally regulated workplace. Here is what the law says, in plain language:
 
-To get an answer, you could:
-- Read section 235 of the Canada Labour Code, Part III, along with the rules on lay-offs and when a lay-off counts as the end of your job.
-- Contact the federal Labour Program (Employment and Social Development Canada).
-- Talk to a lawyer or, if you have one, your union representative.
+**Who can file an unjust dismissal complaint (s. 240(1))**
+You can file a written complaint with the Head (the federal Labour Program official in charge) if you believe your firing was unjust AND:
+- you worked for the same employer for at least 12 months in a row without a break, and
+- you are not part of a unionized group covered by a collective agreement.
 
-These rules apply only to federally regulated workplaces. If your workplace falls under provincial or territorial rules, different laws apply.
+**Deadline (s. 240(2) and (3))**
+You must file within 90 days from the date you were fired. The Head can extend this deadline only in limited situations. One example is if you filed on time with the wrong government official and honestly believed they could handle it. Other situations may be set out in the regulations. Don't wait: file as soon as you can.
 
-This is for information only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",,189;174;236;242;185
-I think I was fired unfairly. Can I file a complaint?,240,True,"Yes, you may be able to file a complaint for unjust (unfair) dismissal, if you meet certain conditions.
+**Only one complaint for the same facts (s. 240(1.1))**
+If you already filed a complaint based on mostly the same facts under certain other parts of the Code (subsections 246.1(1) or 247.99(1)), you can't also file an unjust dismissal complaint unless you withdraw that other complaint first.
 
-Who can file (s. 240(1)):
-- You must have worked for your employer for at least 12 months in a row without a break.
-- You must not be part of a group of employees covered by a collective agreement (a union contract).
-- The complaint must be made in writing to the Head (the federal official who handles these complaints).
+**Getting the reasons for your firing (s. 241(1))**
+You, or the Head, can ask your employer in writing to explain why you were fired. Your employer must give a written explanation within 15 days of the request.
 
-Deadline (s. 240(2) and (3)):
-- You must file within 90 days of the day you were let go.
-- The Head can give you more time in some cases. One example is if you filed on time but with the wrong government official, and you honestly believed that official could handle it.
+**What happens after you file (s. 241(2) to (5))**
+- The Head will try to help you and your employer settle the complaint.
+- If it isn't settled within a reasonable time, you can ask in writing for your complaint to be sent to the Board, which can decide whether the firing was unjust.
+- Respond to letters from the Head. If you don't reply, the Head may send you a notice giving you at least 30 days to ask for a referral to the Board. If you don't make that request in time, your complaint may be treated as withdrawn.
 
-One complaint at a time (s. 240(1.1)):
-- You can't file this complaint if you've already filed another complaint based on mostly the same facts under s. 246.1(1) or s. 247.99(1), unless you withdrew that other complaint.
+**If you are owed wages or other money (s. 251.01)**
+Separately, if your employer owes you unpaid wages or other amounts under the Code, you may be able to file a written complaint about that. It usually has to be filed within six months of the last day the money should have been paid (s. 251.01(1) and (2)(a)). You can file this wage complaint even while your unjust dismissal complaint is going on, but it will be put on hold until the dismissal complaint is withdrawn or resolved (s. 251.01(3.1) and (4)).
 
-Following the employer's other rules doesn't cancel your rights (s. 240(1.01)):
-- Your employer giving you proper notice or severance pay does not take away your right to file. The Board can still decide your firing was unjust and can order remedies, including getting your job back.
+**If you are unionized**
+The sections provided don't explain what options you have if your firing is covered by a collective agreement. You may want to talk to your union.
 
-Asking for the reasons (s. 241(1)):
-- You, or the Head, can ask your employer in writing to explain why you were fired.
-- Your employer must give a written explanation within 15 days of the request.
+This only applies to federally regulated workplaces, such as banks, airlines, telecommunications, and interprovincial transportation. It does not cover provincially regulated jobs.
 
-What happens after you file (s. 241(2) to (5)):
-- The Head will first try to help you and your employer settle the complaint.
-- If it isn't settled within a reasonable time, you can ask in writing for the complaint to be sent to the Board for a decision.
-- Respond to any letters from the Head. If you don't reply, the Head can give you written notice that you have 30 days (or longer if the regulations allow) to ask in writing for the complaint to go to the Board. If you don't make that request in time, the complaint may be treated as withdrawn.
+This information is for general informational purposes only and is not legal advice. If you need advice about your own situation, please consider speaking with a lawyer or a legal clinic.",240;241;251.01,251.01;251.1;182;240;241
+How long after being laid off do I have to file a complaint about unpaid wages?,251.01,False,"The sections of the Canada Labour Code, Part III that were provided do not answer this question. None of them set out a deadline for filing a complaint about unpaid wages after a layoff. One of the provided sections does set a 90-day deadline, but only for complaints that an employer punished an employee (a 'reprisal'), for example for asserting their rights. That is a different kind of complaint from an unpaid wages complaint, so it would not be accurate to apply that deadline to your situation. To get the correct deadline, look at the parts of the Canada Labour Code, Part III that deal with wage complaints, or contact the federal Labour Program. Keep in mind that this only applies to federally regulated workplaces. If you work in a provincially regulated workplace, your provincial employment standards rules apply instead. This information is for general purposes only and is not legal advice. If you need legal advice, consider speaking with a lawyer or a legal clinic.",,182;242;246.1;239.3;239.2
+How much notice do I need to give my employer if I want to quit?,none,False,"The sections of the Canada Labour Code, Part III provided here do not say how much notice an employee must give when quitting (resigning) their job. The sections provided only cover related but different situations: how much notice an employer must give when it ends someone's job, and how much notice an employee must give before taking certain types of leave or when a work-related health situation changes. None of these set a notice period for an employee who decides to quit, so I can't give you an answer based on these sections. You may want to check your employment contract or collective agreement (if you have one), since these often set out resignation notice rules. You can also contact the Labour Program of Employment and Social Development Canada. This information is for general information only and is not legal advice. If you need advice about your own situation, please speak with a lawyer.",,213;205.2;230;207;247.6
+How do I file a complaint with the Ministry of Labour?,251.01,True,"For informational purposes only, not legal advice. These rules apply only to federally regulated workplaces (for example banks, airlines, telecommunications, interprovincial transportation). If your workplace is provincially regulated, a provincial 'Ministry of Labour' handles complaints, and the provincial rules are not covered here.
 
-If you're owed unpaid wages or other money:
-- You may be able to file a separate written complaint about money owed to you. That complaint would be put on hold until your unjust dismissal complaint is withdrawn or resolved (s. 251.01(3.1) and (4)).
+**Who you complain to and how**
+Under the Canada Labour Code, Part III, you do not file with a 'Ministry of Labour'. You make your complaint **in writing** to the 'Head', the official in charge of labour standards (s. 251.01(1)). You can complain if you believe your employer has broken:
+- a rule in Part III of the Code,
+- a regulation made under Part III, or
+- an order (s. 251.01(1)).
 
-If you're in a union or have worked there less than 12 months, this type of complaint isn't open to you. The sections provided here don't explain what other options you might have.
+**Deadlines**
+- **Unpaid wages or other money owed:** within 6 months from the last day your employer was required to pay it (s. 251.01(2)(a)).
+- **Any other complaint:** within 6 months from the day the problem happened (s. 251.01(2)(b)).
+- **Equal treatment complaints:** within 6 months, counted either from when you got your employer's answer to your request (or when the time for answering ran out), or from when you knew, or should have known, about the problem (s. 251.01(2.1)).
 
-These rules apply only to federally regulated workplaces, not provincial or territorial ones.
+**If you miss the deadline**
+The Head may give you more time in some cases. One example is if you complained on time to a government official who had no power to deal with it, but you believed they did (s. 251.01(3)).
 
-This information is for general information only and is not legal advice. If you need advice about your own situation, consider speaking with a lawyer.",240;241;251.01,251.01;251.1;182;240;241
-How long after being laid off do I have to file a complaint about unpaid wages?,251.01,True,"Under the federal rules, you generally have six months to file a written complaint with the Head (the official who handles labour standards complaints). For unpaid wages or other money you are owed under Part III of the Canada Labour Code, the six months starts on the last day your employer was required to pay you those wages or amounts. It does not start on the day you were laid off (s. 251.01(1) and (2)(a)).
+**Limits to keep in mind**
+- If you already made a complaint based on mostly the same facts under certain other parts of the Code, you generally cannot also file this complaint unless you withdraw the other one. One exception: you can still file about unpaid wages or other money owed, but that complaint is put on hold until the other one is withdrawn or settled (s. 251.01(3.1) and (4)).
+- If the disagreement must be settled only through your collective agreement, you cannot make a complaint under this section (s. 251.01(5)).
+- If you asked your employer about equal treatment, you must wait for their answer, or for the answer deadline to pass, before complaining about that issue (s. 251.01(1.1)).
 
-The Head may give you more time in some situations. One example is if you filed your complaint on time, but with a government official who did not actually have the power to deal with it, and you believed they did. Extra time may also be allowed in other situations set out in the regulations (s. 251.01(3)).
+**What the sections don't cover**
+These sections do not say which form to use, the mailing or online address, or other practical steps. For those details, contact the federal Labour Program (Employment and Social Development Canada). If you need advice about your own situation, consider speaking with a lawyer.",251.01,182;251.01;266;247.991;251.14
+How do I negotiate a raise or promotion with my employer?,none,False,"The sections of the Canada Labour Code, Part III that I was given do not explain how to negotiate a raise or a promotion with your employer, so I can't answer this question from the law provided.
 
-Things to keep in mind:
-- If you have already filed another complaint based on mostly the same facts, you normally cannot also file this one unless the other complaint is withdrawn. This applies to an unjust dismissal complaint or a reprisal complaint (s. 251.01(3.1)).
-- There is an exception. You can still file a complaint that is only about unpaid wages or other money owed to you, including termination pay and severance pay. However, it will be put on hold until the other complaint is withdrawn or resolved (s. 251.01(4)).
-- If your issue is a disagreement that must be settled only through your collective agreement (union contract), this complaint process may not be available (s. 251.01(5)).
+The sections I have deal with related but different topics. They cover your right to be told about job or promotion openings in certain situations, such as when your employer shares openings in writing or when you are on a leave of absence. They also protect you from being punished for using your rights. None of them describe how to ask for or negotiate a raise or promotion.
 
-To be safe, file as soon as possible, and well within six months of the date your pay was due.
+For help with this, you could:
+- check your employment contract or workplace policies;
+- talk to your union representative if you have one, since a collective agreement may set out pay and promotion rules; or
+- contact the federal Labour Program (Employment and Social Development Canada).
 
-This applies only to federally regulated workplaces. It is for informational purposes only and is not legal advice. If you need legal advice, please speak with a lawyer.",251.01,182;242;246.1;239.3;251.01
-How much notice do I need to give my employer if I want to quit?,none,False,"The sections of the Canada Labour Code, Part III that were provided do not say how much notice an employee must give an employer when quitting. The sections provided only deal with other situations: how much notice an employer must give when ending someone's job, and how much notice an employee must give before taking certain types of leave or changing the length of a leave. None of them set out a notice period for an employee who wants to resign, so I can't give you an answer based on these sections. It may help to check your employment contract or collective agreement, if you have one, or to contact the Labour Program at Employment and Social Development Canada. Keep in mind that the Canada Labour Code only applies to federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial transportation. If you work in a provincially regulated workplace, your province's or territory's employment standards rules apply instead. This information is for general purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer.",,213;205.2;230;207;247.6
-How do I file a complaint with the Ministry of Labour?,none,True,"Under the Canada Labour Code, you don't file a complaint with a 'Ministry of Labour.' Instead, you send it to an official the law calls 'the Head.' Note that 'Ministry of Labour' usually refers to a provincial government office. The Canada Labour Code only covers federally regulated workplaces, such as banks, airlines, telecommunications and interprovincial transportation. If your workplace is provincially regulated, these rules do not apply, and you would need to check your province's own labour laws.
+This is for informational purposes only and is not legal advice. If you need legal advice, please speak with a lawyer.",,182.3;210.1;209;246.1;239
+How many overtime hours can I work?,171,False,"The sections of the Canada Labour Code, Part III that were provided do not answer this question. They do not set a maximum number of overtime hours you can work in a day or a week. The sections provided only cover related topics: what counts as overtime (hours worked beyond your standard hours), how much you must be paid for overtime or how much paid time off you get instead, and when you can refuse overtime to take care of certain family responsibilities. None of them state a limit on how many overtime hours are allowed. The rules on maximum hours of work are likely in other parts of the Code or its regulations that were not included here.
 
-Here is what the sections provided say about filing a complaint under the federal rules:
+To get an accurate answer, you could look at the Code's sections on hours of work, check any collective agreement that applies to you, or contact the Labour Program of Employment and Social Development Canada. Please note that this only applies to federally regulated workplaces, not provincial or territorial ones.
 
-1. **Who can complain and about what:** Any employee can complain if they believe their employer has broken a rule in Part III of the Code, its regulations, or an order (s. 251.01(1)).
-
-2. **How:** The complaint must be made **in writing** to the Head (s. 251.01(1)).
-
-3. **Deadline:** You generally have **six months** to file (s. 251.01(2)):
-- For unpaid wages or other money owed to you, the six months start from the last day your employer was supposed to pay you.
-- For any other complaint, the six months start from the day the problem happened.
-
-4. **Late complaints:** The Head may allow more time in some cases. One example is if you filed on time but sent your complaint to the wrong government official, and you believed that person could handle it (s. 251.01(3)).
-
-5. **Limits:**
-- You generally can't file this kind of complaint if you already filed a complaint based on mostly the same facts under certain other parts of the Code, such as an unjust dismissal complaint, unless you withdrew it (s. 251.01(3.1)).
-- There is one exception. You can still file a complaint about unpaid wages or other money owed to you, but it will be put on hold until the other complaint is withdrawn or resolved (s. 251.01(4)).
-- If you are covered by a collective agreement (union contract) that is the only way to settle the issue, you can't use this complaint process for it (s. 251.01(5)).
-- If your complaint is about a request for flexible work arrangements, there are only limited grounds for complaining (s. 251.01(4.1)).
-
-6. **Money recovered:** If the Head collects money for you through this process, it is held in a special account and can be paid out to the employee entitled to it (s. 251.14(1)).
-
-The sections provided do not explain the practical steps, such as which form to use, a mailing address, or an online portal. For those details, check the Government of Canada's Labour Program website.
-
-This information is for general informational purposes only and is not legal advice. If you need advice about your specific situation, consider speaking with a lawyer or a legal clinic.",251.01;251.14,182;251.01;266;247.991;251.14
-How do I negotiate a raise or promotion with my employer?,none,False,"The sections of the Canada Labour Code, Part III that were provided do not explain how to negotiate a raise or a promotion with your employer. These sections cover other topics, such as being told about job openings while you are on leave, medical leave, protection from being punished for using your rights, and how your years of service carry over when a business is sold or transferred. None of them give steps or rules for asking for more pay or a higher position. Raises and promotions are usually worked out between you and your employer, or through a union's collective agreement if you have one. You may want to talk to your human resources department, your union representative if you have one, or a career or employment advisor. This information is for general purposes only and is not legal advice. If you need legal advice, please speak with a lawyer or legal clinic.",,210.1;209;246.1;239;189
+This information is for general informational purposes only and is not legal advice. If you need legal advice about your situation, please speak with a lawyer or another qualified legal professional.",,174.1;174;166;258;196

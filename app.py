@@ -13,6 +13,8 @@ from prompt import SYSTEM
 
 K = 5                     # sections given to Claude (chosen in the analysis)
 MAX_LIVE_QUESTIONS = 5    # per visit, to cap spending
+LAW_CURRENT_TO = "October 29, 2026"     # update both dates with data/sections.csv
+LAW_LAST_AMENDED = "October 20, 2026"
 
 STOPWORDS = {"how", "much", "many", "what", "when", "can", "do", "i", "am", "is", "are", "the",
              "a", "an", "to", "of", "my", "me", "if", "in", "for", "on", "be", "have", "with",
@@ -101,34 +103,35 @@ def secret(name):
 
 # --- 1. The answer first ---
 st.title("Canada Labour Code: plain-language answers")
-st.caption("Get plain-language answers to questions about federal labour standards, with the exact section of the Canada Labour Code cited for each answer. In testing, Claude cited the right section for 83% of test questions and flagged both off-topic test questions as not covered.")
+st.caption("Get plain-language answers to questions about federal labour standards, with the exact section of the Canada Labour Code cited for each answer. In testing, Claude cited the right section for 74% of the test questions the law answers (14 of 19) and flagged both off-topic test questions as not covered.")
 st.warning("Federal labour standards only (Canada Labour Code, Part III), which apply to federally "
            "regulated workplaces such as banks, airlines and telecoms. Information, not legal advice. "
            "Not an official version of the law.")
+st.markdown(f"**Law current to {LAW_CURRENT_TO}** (last amended {LAW_LAST_AMENDED}).")
 with st.sidebar:
     st.header("How it works")
-    st.markdown("""
+    st.markdown(f"""
             **How it works**
             1. Keyword search (BM25) finds the most relevant sections of the law.
             2. The top 5 sections are given to Claude.
             3. Claude answers in plain language and cites the sections it used.
 
-            **How well (tested on 20 questions: 18 answerable, 2 off-topic)**
-            - The right section was cited for 83% of answerable questions.
+            **How well (tested on 21 questions: 19 answerable, 2 off-topic)**
+            - The right section was cited for 74% of answerable questions (14 of 19).
             - Both off-topic questions were marked as not covered, and the user was told.
             - Every miss came from search not finding the right section. When Claude had it, it always cited it.
 
             **Limits**
             - Everyday words like "laid off" or "fired" can miss, because the law says "terminates" and "dismissed".
-            - Small test set (20 questions), so treat the numbers as a guide.
-            - Law current to December 29, 2025 (last amended December 12, 2025).
+            - Small test set (21 questions), so treat the numbers as a guide.
+            - Law current to {LAW_CURRENT_TO} (last amended {LAW_LAST_AMENDED}).
         """)
 
 browse, live = st.tabs(["Tested questions", "Ask your own"])
 
-# --- 2. Browse the 20 tested questions (saved answers, no API calls) ---
+# --- 2. Browse the 21 tested questions (saved answers, no API calls) ---
 with browse:
-    st.markdown("These are the 20 questions used to evaluate the system, with Claude's saved answers.")
+    st.markdown("These are the 21 questions used to evaluate the system, with Claude's saved answers.")
     question = st.selectbox("Pick a question", saved["question"])
     row = saved[saved["question"] == question].iloc[0]
     cited = [c for c in row["cited_sections"].split(";") if c]
