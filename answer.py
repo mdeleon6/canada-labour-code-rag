@@ -35,7 +35,20 @@ def build_context(numbers, sections):
     return "\n\n".join(blocks)
 
 
-def answer_question(client, question, numbers, sections):
+def list_divisions(divisions):
+    """Return one line per division, like 'DIVISION X: Individual Terminations of Employment'."""
+    lines = []
+    for row in divisions.itertuples():
+        lines.append(f"{row.number}: {row.name}")
+    return "\n".join(lines)
+
+
+def clean_citation(text):
+    """Turn 's. 230(1)' into '230', so it matches our section numbers."""
+    return text.removeprefix("s. ").split("(")[0].strip()
+
+
+def answer_question(client, question, numbers, sections, divisions):
     """Ask Claude to answer using only the picked sections."""
     context = build_context(numbers, sections)
     response = client.beta.messages.create(
@@ -47,12 +60,16 @@ def answer_question(client, question, numbers, sections):
                        "format": {"type": "json_schema", "schema": ANSWER_SCHEMA}},
         system=SYSTEM,
         messages=[{"role": "user",
-                   "content": f"Sections:\n\n{context}\n\nQuestion: {question}"}],
+                   "content": f"Divisions of Part III:\n{list_divisions(divisions)}"
+                              f"\n\nSections:\n\n{context}\n\nQuestion: {question}"}],
     )
     if response.stop_reason == "refusal":
         return {"covered": False, "answer": "This question couldn't be answered.", "cited_sections": []}
     text = next(block.text for block in response.content if block.type == "text")
-    return json.loads(text)
+    result = json.loads(text)
+    cited = [clean_citation(number) for number in result["cited_sections"]]
+    result["cited_sections"] = list(dict.fromkeys(cited))      # drop repeats, keep the order
+    return result
 
 
 if __name__ == "__main__":
@@ -68,3 +85,10 @@ if __name__ == "__main__":
     assert "\n\n[Reg. 11.1] Canada Labour Standards Regulations\n" in context
     assert build_context([], sections) == "No sections were provided."
     print("Context checks passed")
+
+    divisions = pd.read_csv("data/divisions.csv", dtype=str)
+    assert "DIVISION X: Individual Terminations of Employment" in list_divisions(divisions).split("\n")
+    assert clean_citation("s. 230(1)") == "230"
+    assert clean_citation("Reg. 30") == "Reg. 30"
+    assert clean_citation("206.1") == "206.1"
+    print("Division and citation checks passed")
