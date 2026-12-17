@@ -1,0 +1,40 @@
+question,picked
+How much vacation am I entitled to?,184;183;184.01;185;Reg. 13
+How many weeks of vacation do I get after working somewhere for 6 years?,184;183;184.01;185;Reg. 13
+How is my vacation pay calculated?,184.01;184;186;183;Reg. 14
+How much vacation pay am I owed if I am laid off?,188;184.01;186;184;Reg. 30
+What is the most hours I can be made to work in a week?,171;169;172;176;177
+How many hours are in a standard work week?,169;171;Reg. 6;170;174
+How many hours of rest am I entitled to between shifts?,169.2;173;173.1;Reg. 8;171
+How much time off do I get between two shifts?,169.2;173;Reg. 8;171;Reg. 9
+"My employer is refusing to pay me overtime, what can I do?",174;251.01;169;171;251.1
+What rate am I paid for overtime?,174;Reg. 20;169;Reg. 7;Reg. 6
+How much notice am I entitled to if my employer is terminating my employment?,230;229.1;231;Reg. 30;212
+"If I get let go, how many weeks of warning do I get?",230;229.1;231;232;212
+Can I be fired without notice if it is for just cause?,229.1;230;240;242;235
+How do I calculate severance pay if I have been laid off?,235;Reg. 30;Reg. 31;Reg. 32;230
+Am I entitled to severance pay if I am laid off in my first few months?,235;Reg. 30;230;229.1;Reg. 29
+I think I was fired unfairly. Can I file a complaint?,240;242;241;Reg. 29.1;246.1
+How long after being laid off do I have to file a complaint about unpaid wages?,251.01;Reg. 29.3;247;251.05;Reg. 30
+How much notice do I need to give my employer if I want to quit?,230;229.1;235;253.2
+How do I file a complaint with the Ministry of Labour?,251.01;Reg. 29.3;240;246.1;251.02
+How do I negotiate a raise or promotion with my employer?,182.1;182.2;182.3;178;209.3
+How many overtime hours can I work?,171;174.1;172;176;177
+"I was called in for a shift but sent home after one hour because it was slow. Do I have to be paid for the whole shift, or only the hour I worked?",Reg. 11.1;247;173.01;173.1;169
+"My employer sends me home early almost every week, and it's cutting my income a lot. Do they have to give me notice of shift changes?",173.1;Reg. 11.1;173.01;173;169
+How long can a temporary layoff last before it counts as a termination?,Reg. 30;230;235;Reg. 29;212
+I've been on temporary layoff for four months and haven't heard anything. Am I owed severance or termination pay now?,Reg. 30;235;230;Reg. 29;229.1
+Can my employer lay me off without giving me a recall date?,Reg. 30;230;229.1;235;240
+"I'm 16. Can I legally work for a federally regulated employer, like a bank or a trucking company?",179;Reg. 10;181;167
+Are there limits on what hours or what kinds of jobs a worker under 18 can do?,179;Reg. 10;181;Reg. 11
+"How many weeks of maternity leave and parental leave can I take, and do I get my job back when I return?",206;206.1;209.1;206.2;209.3
+"How many paid sick days do I get per year, and when can my employer ask for a doctor's note?",239;Reg. 33.1;206.6;Reg. 17;Reg. 24.1
+Can I be fired or demoted while I'm on maternity or medical leave?,209.3;239;209.1;240;246.1
+"My grandmother died. Does she count as immediate family, and how many days of bereavement leave can I take?",210;Reg. 33;Reg. 17;210.4;210.5
+"How many of my bereavement days are paid, and do I need to have worked for the employer for a certain length of time first?",210;Reg. 17;Reg. 33;210.4;210.6
+"Which days count as general holidays, and how is holiday pay calculated if my hours change every week?",166;196;Reg. 17;Reg. 18;192
+I had to work on Canada Day. What am I owed for that?,197;196;192;Reg. 18;166
+I'm working from home and use my own phone and internet for work. Does my employer have to reimburse me?,238.1;Reg. 23.1;238.2;177.1
+"I just got laid off. How much will I get from Employment Insurance each week, and how long do I have to wait before the first payment?",230;235;Reg. 30;Reg. 31;Reg. 29
+"I'm getting $12,000 in severance pay. How much tax will be taken off it, and can I put it into my RRSP to avoid the tax?",
+I'm a server at a restaurant in Halifax. My manager keeps sending me home after two hours. Do they have to pay me for the full shift?,Reg. 11.1;167;173.01;173.1;Reg. 20

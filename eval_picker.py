@@ -5,7 +5,7 @@ import pandas as pd
 
 from picker import build_section_list, keep_valid, pick_sections
 
-PICKS = Path("data/picks_regs.csv")
+PICKS = Path("data/picks_text.csv")
 
 
 def all_picked(expected, picked):

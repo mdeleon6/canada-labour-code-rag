@@ -12,6 +12,7 @@ PICK_PROMPT = (
     "Users use plain language, while the Code uses legal language. Your job is to bridge the gap between the two. "
     "Work out what is happening to the person at work, then look for the formal name the law would give that situation. "
     "A title can be vague on its own, so read it together with its division. "
+    "When a title is too vague, its line also includes the start of the section's text. Use that text to see what the section covers. "
 
     # 3. What it can use
     "You will get a list of sections from Part III of the Code and from its regulations, one per line: section number | division | title. "
@@ -40,14 +41,30 @@ PICK_SCHEMA = {
 }
 
 
+def find_vague(sections):
+    """True for each section whose title doesn't show what it's about."""
+    blank = sections["title"].isna()
+    generic = sections["title"].isin(["Application", "Definitions"])
+    shared = sections.duplicated(["division", "title"], keep=False)
+    return blank | generic | shared
+
+
+def first_words(text, limit=250):
+    """Return the first words of a section's text."""
+    return " ".join(text.split()[:limit])
+
+
 def build_section_list(sections: pd.DataFrame) -> str:
     """Return one line per section: number | division | title."""
     lines = []
-    for row in sections.itertuples(index=False):
+    for row, vague in zip(sections.itertuples(index=False), find_vague(sections)):
         number = row.section if pd.notna(row.section) else ""
         division = row.division if pd.notna(row.division) else ""
         title = row.title if pd.notna(row.title) else ""
-        lines.append(f"{number} | {division} | {title}")
+        line = f"{number} | {division} | {title}"
+        if vague:
+            line = line + " | " + first_words(row.text)
+        lines.append(line)
     return "\n".join(lines)
 
 
@@ -80,12 +97,14 @@ def keep_valid(picked, known, limit=5):
 
 
 if __name__ == "__main__":
-    sections = pd.read_csv("data/sections.csv", dtype={"section": str})
+    code = pd.read_csv("data/sections.csv", dtype={"section": str})
+    regs = pd.read_csv("data/regulations.csv", dtype={"section": str})
+    sections = pd.concat([code, regs], ignore_index=True)
     text = build_section_list(sections)
     lines = text.split("\n")
     print("\n".join(lines[:3]))
 
-    assert len(lines) == 215
+    assert len(lines) == 268
     assert "235 | Severance Pay | Minimum rate" in lines
     assert not any(line.endswith("nan") for line in lines)
     print("All checks passed")
@@ -93,3 +112,17 @@ if __name__ == "__main__":
     known = set(sections["section"])
     assert keep_valid(["235", "999", "235", "230"], known) == ["235", "230"]
     print("Valid picks check passed")
+    
+    vague = sections[find_vague(sections)]["section"].tolist()
+    print(len(vague), "vague titles")
+    assert "229.1" in vague and "166" in vague and "242" in vague
+    assert "235" not in vague and "Reg. 30" not in vague
+    print("Vague titles check passed")
+
+    assert first_words("a b c d", limit=2) == "a b"
+    by_number = dict(zip(sections["section"], lines))
+    assert "just cause" in by_number["229.1"]
+    assert "Canada Day" in by_number["166"]
+    assert "family violence" in by_number["206.7"]
+    assert by_number["235"] == "235 | Severance Pay | Minimum rate"
+    print("Extra text check passed")
