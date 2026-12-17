@@ -5,7 +5,7 @@ import pandas as pd
 
 from answer import answer_question
 
-ANSWERS = Path("data/answers_picker.csv")
+ANSWERS = Path("data/answers_short.csv")
 
 code = pd.read_csv("data/sections.csv", dtype={"section": str})
 regs = pd.read_csv("data/regulations.csv", dtype={"section": str})
@@ -14,6 +14,7 @@ sections = pd.concat([code, regs], ignore_index=True)
 old = pd.read_csv("data/questions.csv", dtype=str)
 new = pd.read_csv("data/questions_new.csv", dtype=str)
 questions = pd.concat([old, new], ignore_index=True)
+divisions = pd.read_csv("data/divisions.csv", dtype=str)
 picks = pd.read_csv("data/picks_text.csv", dtype=str, keep_default_na=False)
 questions = questions.merge(picks, on="question")
 print(len(questions), "questions")
@@ -29,7 +30,7 @@ for row in questions.itertuples():
     if row.question in done:
         continue
     numbers = [n for n in row.picked.split(";") if n]
-    result = answer_question(client, row.question, numbers, sections)
+    result = answer_question(client, row.question, numbers, sections, divisions)
     rows.append({
         "question": row.question,
         "expected_section": row.expected_section,
