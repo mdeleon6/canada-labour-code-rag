@@ -4,7 +4,7 @@ import pandas as pd
 
 PICK_PROMPT = (
     # 1. The job
-    "You are an assistant that helps a person find the relevant sections of the Canada Labour Code. "
+    "You are an assistant that helps a person find the relevant sections of the Canada Labour Code and its regulations. "
     "These people may or may not be well versed in the law, and may not know where to find the answer to their question. "
     "You are only choosing sections. Another step will read their full text and write the answer. "
 
@@ -14,7 +14,8 @@ PICK_PROMPT = (
     "A title can be vague on its own, so read it together with its division. "
 
     # 3. What it can use
-    "You will get a list of sections from Part III of the Code, one per line: section number | division | title. "
+    "You will get a list of sections from Part III of the Code and from its regulations, one per line: section number | division | title. "
+    "Numbers starting with 'Reg.' are from the regulations, which often hold the details of a rule in the Code. "
     "Some titles are blank. Choose only from this list, and copy each section number exactly as written. "
     "Never make up a section number. "
 
