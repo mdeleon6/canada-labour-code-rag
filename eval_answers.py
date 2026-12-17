@@ -5,7 +5,7 @@ import pandas as pd
 
 from answer import answer_question
 
-ANSWERS = Path("data/answers_short.csv")
+ANSWERS = Path("data/answers_rules.csv")
 
 code = pd.read_csv("data/sections.csv", dtype={"section": str})
 regs = pd.read_csv("data/regulations.csv", dtype={"section": str})
